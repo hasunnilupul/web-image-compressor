@@ -4,6 +4,8 @@ Compress multiple images **in the browser** using React, Canvas API, and Web Wor
 
 ![preview](./public/demo-preview.png)
 
+👉 **Live Demo**: [web-image-compressor-omega.vercel.app](https://web-image-compressor-omega.vercel.app)
+
 ---
 
 ## 🚀 Features
